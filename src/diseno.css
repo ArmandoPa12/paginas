@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 16px 12px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background-color: #f4f7fb;
+    color: #1e293b;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+    padding: 16px;
+    border-radius: 12px;
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+.foto-perfil img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    background-color: #93c5fd;
+    display: block;
+}
+
+.datos-personales h1 {
+    font-size: 1.2rem;
+}
+
+.datos-personales p {
+    font-size: 0.85rem;
+    margin-top: 2px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+main section {
+    background-color: #ffffff;
+    border: 1px solid #dbe2ea;
+    border-radius: 10px;
+    padding: 12px 14px;
+}
+
+main section h2 {
+    font-size: 1rem;
+    color: #1e3a8a;
+    margin-bottom: 8px;
+}
+
+.contenido-seccion p,
+.item-formacion p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: #334155;
+}
+
+.lista-formacion {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.item-formacion h3 {
+    font-size: 0.9rem;
+    color: #0f172a;
+}
+
+.item-formacion span {
+    display: inline-block;
+    margin-top: 2px;
+    font-size: 0.78rem;
+    color: #64748b;
+}
+
+.grupos-habilidades {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.item-habilidad {
+    flex: 1 1 200px;
+    background-color: #eff6ff;
+    border: 1px solid #dbeafe;
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+.item-habilidad h3 {
+    font-size: 0.9rem;
+    color: #2563eb;
+    margin-bottom: 6px;
+}
+
+.item-habilidad ul {
+    padding-left: 16px;
+}
+
+.item-habilidad li {
+    font-size: 0.84rem;
+    line-height: 1.35;
+    color: #334155;
+}
+
+/* Pie de página más compacto */
+footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background-color: #1e3a8a;
+    color: #ffffff;
+}
+
+footer h2 {
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+}
+
+footer p,
+footer li {
+    font-size: 0.84rem;
+    line-height: 1.35;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer a {
+    color: #dbeafe;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
