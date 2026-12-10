@@ -10,6 +10,10 @@
 
 <body>
     <header>
+        <div>
+            <button id="btn-tema" class="btn-tema" aria-label="Cambiar tema">Modo oscuro</button>
+        </div>
+
         <div class="foto-perfil">
             <img src="img/saco.jpg" alt="foto cristhian camacho">
         </div>
@@ -64,6 +68,26 @@
                 </div>
             </div>
         </section>
+        <section id="calculadora">
+            <h2>Calculadora</h2>
+            <input type="number" name="nota1" id="nota1" placeholder="nota 1" max="100" min="0">
+            <input type="number" name="nota2" id="nota2" placeholder="nota 2" max="100" min="0">
+            <input type="number" name="nota3" id="nota3" placeholder="nota 3" max="100" min="0">
+            <button id="btn-calcular">Calcular promedio</button>
+            <p id="resultado-promedio"></p>
+        </section>
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form id="form-contacto" novalidate>
+                <input type="text" id="nombre" placeholder="Tu nombre" required>
+                <input type="email" id="email" placeholder="Tu correo" required>
+                <textarea id="mensaje" placeholder="Escribe tu mensaje (minimo 10 caracteres)" rows="4"
+                    required></textarea>
+                <button type="submit">Enviar</button>
+                <p id="mensaje-error"></p>
+                <p id="mensaje-exito"></p>
+            </form>
+        </section>
     </main>
     <footer>
         <div class="contato">
@@ -81,6 +105,8 @@
             </ul>
         </div>
     </footer>
+
+    <script src="src/script.js"></script>
 </body>
 
 </html>

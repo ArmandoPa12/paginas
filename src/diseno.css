@@ -12,9 +12,11 @@ body {
     font-size: 14px;
     background-color: #f4f7fb;
     color: #1e293b;
+    transition: background-color 0.3s, color 0.3s;
 }
 
 header {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -24,6 +26,25 @@ header {
     border-radius: 12px;
     background-color: #3b82f6;
     color: #ffffff;
+    transition: background-color 0.3s;
+}
+
+.btn-tema {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 0.78rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-tema:hover {
+    background-color: rgba(255, 255, 255, 0.3);
 }
 
 .foto-perfil img {
@@ -57,6 +78,7 @@ main section {
     border: 1px solid #dbe2ea;
     border-radius: 10px;
     padding: 12px 14px;
+    transition: background-color 0.3s, border-color 0.3s;
 }
 
 main section h2 {
@@ -102,6 +124,7 @@ main section h2 {
     border: 1px solid #dbeafe;
     border-radius: 8px;
     padding: 10px 12px;
+    transition: background-color 0.3s, border-color 0.3s;
 }
 
 .item-habilidad h3 {
@@ -120,7 +143,6 @@ main section h2 {
     color: #334155;
 }
 
-/* Pie de página más compacto */
 footer {
     display: flex;
     justify-content: space-between;
@@ -131,6 +153,7 @@ footer {
     border-radius: 10px;
     background-color: #1e3a8a;
     color: #ffffff;
+    transition: background-color 0.3s;
 }
 
 footer h2 {
@@ -156,4 +179,148 @@ footer a {
 
 footer a:hover {
     text-decoration: underline;
+}
+
+body.modo-oscuro {
+    background-color: #0f172a;
+    color: #f1f5f9;
+}
+
+body.modo-oscuro header {
+    background-color: #1d4ed8;
+}
+
+body.modo-oscuro main section {
+    background-color: #1e293b;
+    border-color: #334155;
+}
+
+body.modo-oscuro main section h2 {
+    color: #93c5fd;
+}
+
+body.modo-oscuro .contenido-seccion p,
+body.modo-oscuro .item-formacion p,
+body.modo-oscuro .item-habilidad li {
+    color: #cbd5e1;
+}
+
+body.modo-oscuro .item-formacion h3 {
+    color: #f8fafc;
+}
+
+body.modo-oscuro .item-formacion span {
+    color: #94a3b8;
+}
+
+body.modo-oscuro .item-habilidad {
+    background-color: #0f172a;
+    border-color: #334155;
+}
+
+body.modo-oscuro .item-habilidad h3 {
+    color: #60a5fa;
+}
+
+body.modo-oscuro footer {
+    background-color: #020617;
+    border: 1px solid #1e293b;
+}
+
+input[type=number] {
+    background-color: #cbd5e1;
+    color: #0f172a;
+    padding: 4px 6px;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+}
+
+body.modo-oscuro input[type=number] {
+    background-color: #0f172a;
+    color: #ffffff;
+    border: 1px solid #475569;
+}
+
+
+#form-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#form-contacto input,
+#form-contacto textarea {
+    width: 100%;
+    padding: 8px 10px;
+    font-family: inherit;
+    font-size: 0.85rem;
+    background-color: #f8fafc;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+}
+
+#form-contacto input:focus,
+#form-contacto textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+#form-contacto button[type="submit"] {
+    align-self: flex-start;
+    background-color: #3b82f6;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#form-contacto button[type="submit"]:hover {
+    background-color: #2563eb;
+}
+
+#mensaje-error {
+    color: #dc2626;
+    font-size: 0.82rem;
+    font-weight: bold;
+}
+
+#mensaje-exito {
+    color: #16a34a;
+    font-size: 0.82rem;
+    font-weight: bold;
+}
+
+
+body.modo-oscuro #form-contacto input,
+body.modo-oscuro #form-contacto textarea {
+    background-color: #0f172a;
+    color: #f8fafc;
+    border-color: #334155;
+}
+
+body.modo-oscuro #form-contacto input:focus,
+body.modo-oscuro #form-contacto textarea:focus {
+    border-color: #60a5fa;
+}
+
+body.modo-oscuro #form-contacto button[type="submit"] {
+    background-color: #1d4ed8;
+}
+
+body.modo-oscuro #form-contacto button[type="submit"]:hover {
+    background-color: #2563eb;
+}
+
+body.modo-oscuro #mensaje-error {
+    color: #f87171;
+}
+
+body.modo-oscuro #mensaje-exito {
+    color: #4ade80;
 }
