@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es" style="scroll-behavior: smooth;">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venta de juegos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="importmap">
+    {
+        "imports": {
+            "@floating-ui/core": "https://cdn.jsdelivr.net/npm/@floating-ui/core@1.6.9/+esm",
+            "@floating-ui/dom": "https://cdn.jsdelivr.net/npm/@floating-ui/dom@1.6.13/+esm"
+        }
+    }
+    </script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <script src="/js/script.js"></script>
+</head>
+
+<body>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2 sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#portada">Venta de juegos</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarNavLabel">Menú</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#portada">Portada</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#juegos">Comprar</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+
+    <!-- Sección Portada (Carrusel) -->
+    <section id="portada" class="container my-5">
+        <div id="carouselExample" class="carousel carousel-overlay slide" data-bs-ride="carousel">
+            <div class="carousel-inner rounded-5">
+                <div class="carousel-item active">
+                    <img src="/img/slider/gt6.jpg" class="d-block w-100 object-fit-cover" style="height: 420px;"
+                        alt="Grand Theft Auto VI">
+                </div>
+                <div class="carousel-item">
+                    <img src="/img/slider/ghost.jfif" class="d-block w-100 object-fit-cover" style="height: 420px;"
+                        alt="Ghost of Tsushima">
+                </div>
+                <div class="carousel-item">
+                    <img src="/img/slider/god.jfif" class="d-block w-100 object-fit-cover" style="height: 420px;"
+                        alt="God of War">
+                </div>
+                <div class="carousel-item">
+                    <img src="/img/slider/horizon.jfif" class="d-block w-100 object-fit-cover" style="height: 420px;"
+                        alt="Horizon Zero Dawn">
+                </div>
+                <div class="carousel-item">
+                    <img src="/img/slider/howarts.jfif" class="d-block w-100 object-fit-cover" style="height: 420px;"
+                        alt="Hogwarts Legacy">
+                </div>
+            </div>
+
+            <div class="carousel-overlay-controls">
+                <div>
+                    <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button"
+                        data-bs-target="#carouselExample" data-bs-slide="prev">
+                        <span class="carousel-icon-prev" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button"
+                        data-bs-target="#carouselExample" data-bs-slide="next">
+                        <span class="carousel-icon-next" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="3"
+                        aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="4"
+                        aria-label="Slide 5"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Juegos -->
+    <section id="juegos" class="container my-4">
+        <h1 class="text-center my-4">Juegos destacados</h1>
+
+        <div class="d-grid gap-4" style="grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));">
+            <section class="card border-0 overflow-hidden position-relative rounded-4" style="height: 360px;">
+                <img src="/img/ghost.jfif" class="w-100 h-100 object-fit-cover" alt="Ghost of Tsushima">
+                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-3 text-white"
+                    style="background: linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.25) 55%, transparent 100%);">
+                    <h4 class="card-title mb-1">Ghost of Tsushima</h4>
+                    <p class="small opacity-75 mb-2">Acción • Edición Digital (PC)</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="fw-bold fs-5">$29.99</span>
+                        <button type="button" class="btn-solid theme-primary btn-abrir-compra"
+                            data-titulo="Ghost of Tsushima" data-precio="$29.99" data-plataforma="Edición Digital (PC)"
+                            data-imagen="/img/ghost.jfif">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card border-0 overflow-hidden position-relative rounded-4" style="height: 360px;">
+                <img src="/img/god.jfif" class="w-100 h-100 object-fit-cover" alt="God of War">
+                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-3 text-white"
+                    style="background: linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.25) 55%, transparent 100%);">
+                    <h4 class="card-title mb-1">God of War</h4>
+                    <p class="small opacity-75 mb-2">Acción • Edición Digital (PC)</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="fw-bold fs-5">$29.99</span>
+                        <button type="button" class="btn-solid theme-primary btn-abrir-compra" data-titulo="God of War"
+                            data-precio="$29.99" data-plataforma="Edición Digital (PC)" data-imagen="/img/god.jfif">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card border-0 overflow-hidden position-relative rounded-4" style="height: 360px;">
+                <img src="/img/gta.jfif" class="w-100 h-100 object-fit-cover" alt="Grand Theft Auto VI">
+                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-3 text-white"
+                    style="background: linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.25) 55%, transparent 100%);">
+                    <h4 class="card-title mb-1">Grand Theft Auto VI</h4>
+                    <p class="small opacity-75 mb-2">Acción • Edición Digital (PC)</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="fw-bold fs-5">$29.99</span>
+                        <button type="button" class="btn-solid theme-primary btn-abrir-compra"
+                            data-titulo="Grand Theft Auto VI" data-precio="$29.99"
+                            data-plataforma="Edición Digital (PC)" data-imagen="/img/gta.jfif">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card border-0 overflow-hidden position-relative rounded-4" style="height: 360px;">
+                <img src="/img/horizon.jfif" class="w-100 h-100 object-fit-cover" alt="Horizon Zero Dawn">
+                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-3 text-white"
+                    style="background: linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.25) 55%, transparent 100%);">
+                    <h4 class="card-title mb-1">Horizon Zero Dawn</h4>
+                    <p class="small opacity-75 mb-2">Acción • Edición Digital (PC)</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="fw-bold fs-5">$29.99</span>
+                        <button type="button" class="btn-solid theme-primary btn-abrir-compra"
+                            data-titulo="Horizon Zero Dawn" data-precio="$29.99" data-plataforma="Edición Digital (PC)"
+                            data-imagen="/img/horizon.jfif">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card border-0 overflow-hidden position-relative rounded-4" style="height: 360px;">
+                <img src="/img/final-fantaisy.jpg" class="w-100 h-100 object-fit-cover" alt="Final Fantasy XVI">
+                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-3 text-white"
+                    style="background: linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.25) 55%, transparent 100%);">
+                    <h4 class="card-title mb-1">Final Fantasy XVI</h4>
+                    <p class="small opacity-75 mb-2">RPG • Edición Digital (PC)</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="fw-bold fs-5">$29.99</span>
+                        <button type="button" class="btn-solid theme-primary btn-abrir-compra"
+                            data-titulo="Final Fantasy XVI" data-precio="$29.99" data-plataforma="Edición Digital (PC)"
+                            data-imagen="/img/final-fantaisy.jpg">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card border-0 overflow-hidden position-relative rounded-4" style="height: 360px;">
+                <img src="/img/howarts.jfif" class="w-100 h-100 object-fit-cover" alt="Hogwarts Legacy">
+                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-3 text-white"
+                    style="background: linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.25) 55%, transparent 100%);">
+                    <h4 class="card-title mb-1">Hogwarts Legacy</h4>
+                    <p class="small opacity-75 mb-2">RPG • Edición Digital (PC)</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="fw-bold fs-5">$39.99</span>
+                        <button type="button" class="btn-solid theme-primary btn-abrir-compra"
+                            data-titulo="Hogwarts Legacy" data-precio="$39.99" data-plataforma="Edición Digital (PC)"
+                            data-imagen="/img/howarts.jfif">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <!-- Sección Footer -->
+    <div id="contacto" class="container">
+        <footer class="py-5 my-5 border-top">
+            <div class="d-grid gap-4" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+
+                <!-- Columna 1: Marca y enlaces -->
+                <div>
+                    <a href="#portada"
+                        class="text-body-emphasis text-decoration-none fw-semibold fs-5 d-inline-block mb-2">
+                        Venta de juegos
+                    </a>
+                    <p class="text-body-secondary small mb-3">
+                        Tu tienda de videojuegos digitales para PC al mejor precio y con entrega inmediata.
+                    </p>
+                    <ul class="nav flex-column gap-2 list-unstyled mb-0">
+                        <li class="nav-item">
+                            <a href="#portada" class="nav-link p-0 text-body-secondary">Portada</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#juegos" class="nav-link p-0 text-body-secondary">Comprar</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#contacto" class="nav-link p-0 text-body-secondary">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Columna 2: Contacto -->
+                <div>
+                    <h6 class="fw-semibold mb-3">Contacto</h6>
+                    <ul class="list-unstyled text-body-secondary small d-flex flex-column gap-2 mb-0">
+                        <li>Correo: <a href="mailto:soporte@ventadejuegos.com"
+                                class="text-body-secondary text-decoration-none">soporte@ventadejuegos.com</a></li>
+                        <li>WhatsApp: <a href="https://wa.me/59170000000" target="_blank"
+                                class="text-body-secondary text-decoration-none">+591 700 00000</a></li>
+                        <li>Ubicación: Santa Cruz de la Sierra, Bolivia</li>
+                        <li>Horario: Lun - Sáb, 9:00 a 20:00</li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Redes sociales -->
+                <div>
+                    <h6 class="fw-semibold mb-3">Síguenos</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                        <li>
+                            <a href="#" class="text-body-secondary text-decoration-none small">Facebook</a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-body-secondary text-decoration-none small">Instagram</a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-body-secondary text-decoration-none small">Discord</a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-body-secondary text-decoration-none small">YouTube</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="border-top mt-4 pt-3 text-center text-body-secondary small">
+                © 2026 Venta de juegos. Todos los derechos reservados.
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modal nativo -->
+    <div id="compraModal"
+        class="position-fixed top-0 start-0 w-100 h-100 d-none align-items-center justify-content-center p-3"
+        style="background: rgba(0, 0, 0, 0.65); z-index: 1055;">
+        <div class="card rounded-4 shadow-lg w-100" style="max-width: 420px;">
+            <div class="card-body p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h5 class="fw-bold mb-0">Confirmar compra</h5>
+                    <button type="button" id="btnCerrarModal" class="btn-icon btn-sm btn-subtle"
+                        aria-label="Cerrar">✕</button>
+                </div>
+
+                <div class="d-flex gap-3 align-items-center mb-3">
+                    <img id="modalJuegoImg" src="" alt="Juego" class="rounded-3 object-fit-cover"
+                        style="width: 72px; height: 90px;">
+                    <div>
+                        <h6 id="modalJuegoTitulo" class="fw-bold mb-1">Nombre del juego</h6>
+                        <p id="modalJuegoPlataforma" class="small text-body-secondary mb-1">Plataforma</p>
+                        <span id="modalJuegoPrecio" class="fw-bold fs-5">$0.00</span>
+                    </div>
+                </div>
+
+                <form id="formCompra">
+                    <div class="mb-3">
+                        <label for="correoEntrega" class="form-label small">Correo para recibir la clave</label>
+                        <input type="email" class="form-control" id="correoEntrega" placeholder="tu@correo.com"
+                            required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="metodoPago" class="form-label small">Método de pago</label>
+                        <select class="form-select" id="metodoPago" required>
+                            <option value="Tarjeta">Tarjeta de crédito / débito</option>
+                            <option value="QR">Pago por QR</option>
+                            <option value="PayPal">PayPal</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-solid theme-primary w-100" id="btnConfirmarCompra">
+                        Pagar ahora
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Snackbar de notificación -->
+    <div id="snackCompra" class="position-fixed bottom-0 end-0 m-3 px-4 py-3 rounded-3 shadow text-white d-none"
+        style="background-color: #198754; z-index: 1080; max-width: 360px;">
+        <span id="snackMensaje">¡Compra realizada con éxito!</span>
+    </div>
+</body>
+
+</html>
